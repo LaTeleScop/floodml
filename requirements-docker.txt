@@ -5,8 +5,10 @@ scikit-learn
 Pillow
 scipy
 matplotlib
+gdal
 pandas
 geopandas
 tqdm
 imageio
 fiona
+cartopy
