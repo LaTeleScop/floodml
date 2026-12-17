@@ -271,7 +271,7 @@ class Dataset(object):
             tile, date, algo, mask_path = m["tile"], m["date"], m["type"], m["path"]
             if tile not in available_tiles:
                 continue
-            is_single_date_mask = True if date is not "all" else False
+            is_single_date_mask = True if date != "all" else False
             # Find one or multiple corresponding products while including any date for the global GSW masks
             corresponding_prods = []
             for i in images:
