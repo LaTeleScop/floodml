@@ -1,0 +1,29 @@
+name: floodml
+channels:
+  - rapidsai
+  - conda-forge
+dependencies:
+  - python=3.14
+  - conda[version='>=26.5.0']
+  - mamba[version='>=2.9.0']
+  - certifi[version='>=2026.10.19']
+  - ca-certificates[version='>=2026.10.19']
+  - pip[version='>=26.2.2']
+  - rapids=26.12
+  - ipython[version='>=8.37.0']
+  - cuda-version=13.4
+  - rapids-cli=0.1
+  - matplotlib
+  - imageio
+  - geopandas
+  - scipy
+  - scikit-learn
+  - pandas
+  - tqdm
+  - cartopy
+  - scikit-image
+  - joblib
+  - fiona
+  - numpy
+  - pillow
+  - gdal
