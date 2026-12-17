@@ -21,7 +21,7 @@ from Common import FileSystem
 from Common.Imagery.Dataset import Dataset
 from Common.GDalDatasetWrapper import GDalDatasetWrapper
 from Common.ImageIO import transform_point
-from Common.ImageTools import gdal_warp, gdal_buildvrt
+from Common.ImageTools import gdal_warp
 from Common.Mosaicist import get_copdem_codes
 from Common.Mosaicist import get_gswo_codes
 from Common.Mosaicist import get_esawc_codes
@@ -171,7 +171,7 @@ def main_inference(args):
                     topo_names = get_copdem_codes(copdem_dir, ul_latlon, lr_latlon)
                 else:
                     ## NOT WORKING - Issue to be solved
-                    topo_names = [os.path.join(merit_dir, tile + ".tif")] 
+                    topo_names = [os.path.join(merit_dir, prod.tile + ".tif")] 
                 print("\tDEM file: %s" % topo_names)
                 slp_norm, _ = RDF_tools.slope_creator(tmp_dir, 
                                                       epsg, 
@@ -361,7 +361,7 @@ def main_inference(args):
 
             #####
             ### Export inference post-processed + OCS 3 classes
-            outarray = outpost.copy(); 
+            outarray = outpost.copy()
             outarray[:]= 0
 
             # 1-Flood 2-Forest 3-Forest+Flood 4-Urban 5-Urban+Flood
